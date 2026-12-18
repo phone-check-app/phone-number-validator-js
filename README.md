@@ -77,7 +77,7 @@ pnpm add @phonecheck/phone-number-validator-js
 - TypeScript >= 4.0 (for TypeScript users)
 
 ### Requirements (contributing)
-- Bun >= 1.3 (test runner, package manager, dev tooling)
+- Bun >= 1.5 (test runner, package manager, dev tooling)
 - Node.js >= 24 only needed for `semantic-release` during the publish step
 
 ### Build System
