@@ -93,8 +93,8 @@ this file rule-shaped, not spec-shaped.
 2. **`bun run typecheck && bun run test`** must be clean before pushing.
 3. **`bun run build`** is the canonical build verification (also runs the
    CLI smoke-test in CI).
-4. PRs target `develop`. Merging to `master` is handled by
-   `semantic-release` on the release workflow.
+4. PRs target `develop`. `semantic-release` publishes on push to
+   `develop` and `master`.
 5. Pre-commit hook runs Biome via `lint-staged`. If it fails, **fix the
    underlying issue** — don't `--no-verify`.
 
