@@ -73,7 +73,7 @@ pnpm add @phonecheck/phone-number-validator-js
 ```
 
 ### Requirements (consumers)
-- Node.js >= 22 (Maintenance LTS) — the published bundle is plain Node.js + ESM/CJS
+- Node.js >= 22.24 (Maintenance LTS) — the published bundle is plain Node.js + ESM/CJS
 - TypeScript >= 4.0 (for TypeScript users)
 
 ### Requirements (contributing)
